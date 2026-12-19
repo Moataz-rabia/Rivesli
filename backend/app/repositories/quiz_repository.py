@@ -1,0 +1,97 @@
+from datetime import datetime
+
+from bson import ObjectId
+from bson.errors import InvalidId
+from pymongo import ReturnDocument
+from pymongo.asynchronous.database import AsyncDatabase
+
+
+def _out(doc: dict | None) -> dict | None:
+    if doc is None:
+        return None
+    doc = dict(doc)
+    doc["id"] = str(doc.pop("_id"))
+    return doc
+
+
+def _oid(value: str) -> ObjectId | None:
+    try:
+        return ObjectId(value)
+    except InvalidId:
+        return None
+
+
+class QuizRepository:
+    def __init__(self, db: AsyncDatabase):
+        self._col = db.quizzes
+
+    async def ensure_indexes(self) -> None:
+        await self._col.create_index("owner_id")
+        await self._col.create_index([("owner_id", 1), ("created_at", -1)])
+        await self._col.create_index([("owner_id", 1), ("summary_id", 1)])
+
+    async def list(self, owner_id: str, summary_id: str | None = None) -> list[dict]:
+        query: dict = {"owner_id": owner_id}
+        if summary_id is not None:
+            query["summary_id"] = summary_id
+        cursor = self._col.find(query).sort("created_at", -1)
+        return [_out(doc) async for doc in cursor]
+
+    async def get(self, owner_id: str, quiz_id: str) -> dict | None:
+        oid = _oid(quiz_id)
+        if oid is None:
+            return None
+        return _out(await self._col.find_one({"_id": oid, "owner_id": owner_id}))
+
+    async def create(self, owner_id: str, data: dict) -> dict:
+        doc = dict(data) | {"owner_id": owner_id}
+        result = await self._col.insert_one(doc)
+        return _out(doc | {"_id": result.inserted_id})
+
+    async def update(self, owner_id: str, quiz_id: str, changes: dict) -> dict | None:
+        oid = _oid(quiz_id)
+        if oid is None:
+            return None
+        doc = await self._col.find_one_and_update(
+            {"_id": oid, "owner_id": owner_id},
+            {"$set": changes},
+            return_document=ReturnDocument.AFTER,
+        )
+        return _out(doc)
+
+    async def delete(self, owner_id: str, quiz_id: str) -> dict | None:
+        oid = _oid(quiz_id)
+        if oid is None:
+            return None
+        doc = await self._col.find_one_and_delete({"_id": oid, "owner_id": owner_id})
+        return _out(doc)
+
+    async def count_created_since(
+        self, owner_id: str, start: datetime, end: datetime
+    ) -> int:
+        return await self._col.count_documents(
+            {"owner_id": owner_id, "created_at": {"$gte": start, "$lt": end}}
+        )
+
+    async def fail_stale(self, cutoff: datetime, changes: dict) -> int:
+        result = await self._col.update_many(
+            {"status": "en_cours", "created_at": {"$lt": cutoff}},
+            {"$set": changes},
+        )
+        return result.modified_count
+
+    async def delete_all_for_owner(self, owner_id: str) -> int:
+        result = await self._col.delete_many({"owner_id": owner_id})
+        return result.deleted_count
+
+    async def reassign_owner(self, from_owner_id: str, to_owner_id: str) -> int:
+        result = await self._col.update_many(
+            {"owner_id": from_owner_id}, {"$set": {"owner_id": to_owner_id}}
+        )
+        return result.modified_count
+
+    async def backfill_owner(self, owner_id: str) -> int:
+        result = await self._col.update_many(
+            {"owner_id": {"$exists": False}}, {"$set": {"owner_id": owner_id}}
+        )
+        return result.modified_count

@@ -1,0 +1,63 @@
+:root {
+  --motion-shift: 24px;
+  --motion-shift-sm: 8px;
+}
+
+html, body { overflow-x: clip; }
+
+.fade-enter-active, .fade-leave-active {
+  transition: opacity var(--motion-duration-base) ease;
+}
+.fade-enter-from, .fade-leave-to { opacity: 0; }
+
+.slide-left-enter-active, .slide-left-leave-active,
+.slide-right-enter-active, .slide-right-leave-active,
+.question-next-enter-active, .question-next-leave-active,
+.question-prev-enter-active, .question-prev-leave-active {
+  transition:
+    opacity var(--motion-duration-base) ease,
+    transform var(--motion-duration-base) ease;
+}
+
+.slide-left-enter-from, .question-next-enter-from {
+  opacity: 0;
+  transform: translateX(var(--motion-shift));
+}
+.slide-left-leave-to, .question-next-leave-to {
+  opacity: 0;
+  transform: translateX(calc(var(--motion-shift) * -1));
+}
+.slide-right-enter-from, .question-prev-enter-from {
+  opacity: 0;
+  transform: translateX(calc(var(--motion-shift) * -1));
+}
+.slide-right-leave-to, .question-prev-leave-to {
+  opacity: 0;
+  transform: translateX(var(--motion-shift));
+}
+
+.section-enter-active, .section-leave-active,
+.task-enter-active, .task-leave-active, .task-move {
+  transition:
+    opacity var(--motion-duration-fast) ease,
+    transform var(--motion-duration-fast) ease;
+}
+.section-enter-from, .section-leave-to,
+.task-enter-from, .task-leave-to {
+  opacity: 0;
+  transform: translateY(var(--motion-shift-sm));
+}
+
+.progress .fill {
+  transition: transform var(--motion-duration-slow) ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 1ms;
+    --motion-duration-base: 1ms;
+    --motion-duration-slow: 1ms;
+    --motion-shift: 0px;
+    --motion-shift-sm: 0px;
+  }
+}

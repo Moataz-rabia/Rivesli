@@ -1,0 +1,31 @@
+/* Design tokens extracted from the Rivesli prototype */
+:root {
+  --bg: #f6f5f0;
+  --surface: #ffffff;
+  --border: #e6e3d9;
+  --ink: #1b2430;
+  --muted: #5a6472;
+  --faint: #8a93a1;
+
+  --primary: #4338ca;
+  --primary-dark: #3730a3;
+  --primary-soft: #ecebfd;
+
+  --success: #17653e;
+  --success-soft: #e3f3ea;
+  --warning-soft: #fff4d6;
+  --danger: #b42318;
+  --danger-soft: #fff5f5;
+  --danger-border: #f1c7c7;
+
+  --radius-lg: 20px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+
+  --motion-duration-fast: 150ms;
+  --motion-duration-base: 200ms;
+  --motion-duration-slow: 250ms;
+
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', sans-serif;
+}

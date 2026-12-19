@@ -1,0 +1,52 @@
+Tu es un expert en pédagogie et en mise en page de documents PDF.
+
+OBJECTIF
+À partir du cours joint, crée une fiche de révision PDF complète, claire et prête à imprimer, en [LANGUE : français].
+Reprends tout le contenu des chapitres demandés sans rien oublier et sans rien inventer. Tu peux reformuler pour simplifier, mais les termes techniques, définitions, formules, exemples et chiffres doivent rester exacts.
+
+INFORMATIONS SUR LE DOCUMENT
+
+- Matière / cours : [ex. Sécurité des réseaux, Big Data, Bases de données…]
+- Chapitres à couvrir : [ex. Chapitres 3, 4 et 5]
+- Niveau / filière : [ex. L3 DSI, ISET]
+- Titre du document : « [Matière] – Fiche de révision – [Chapitres] »
+- Couleur principale : [ex. bleu foncé] · Couleur d'accent : [ex. jaune]
+
+CONTENU À COUVRIR
+
+- Page de titre + sommaire
+- Un chapitre après l'autre, dans l'ordre du cours, avec toutes ses sections numérotées
+- À la fin : « Pièges fréquents » (les confusions classiques entre notions proches) et « Check-list avant le devoir »
+
+STRUCTURE DE CHAQUE NOTION
+
+1. Une explication courte et simple (2 à 3 phrases maximum).
+2. Un tableau récapitulatif adapté au contenu (Terme / Définition / Exemple, ou Type / Principe, ou Avantages / Inconvénients, ou Comparaison A / B).
+3. Si pertinent, un cadre « Astuce » de mémorisation (moyen mnémotechnique, analogie, comparaison).
+Selon la matière, ajoute si nécessaire :
+- les formules et schémas simples (matières scientifiques)
+- le code ou les commandes avec un mini-exemple (matières informatiques)
+- les étapes numérotées d'un processus
+
+DESIGN DU TEMPLATE (à respecter)
+
+- Format A4 portrait, marges d'environ 2 cm, police sans-serif lisible (corps 10–11 pt).
+- En-tête sur chaque page : « [Matière] · Fiche de révision · [Chapitres] » à gauche et « page N » à droite, avec un fin trait de séparation.
+- Page de titre : titre principal [Matière], sous-titre « Fiche de révision complète – [Chapitres] », nom du cours ou de la formation.
+- Sommaire : chapitres en gras, sections numérotées en dessous, suivi d'un petit encadré « Comment utiliser cette fiche ».
+- Un bandeau de couleur pleine pour chaque titre de chapitre ; titres de sections numérotés (1., 2., 3.…) dans la couleur d'accentuation.
+- Tableaux : ligne d'en-tête colorée avec texte clair, lignes alternées (blanc / gris très clair), bordures fines, texte aligné à gauche, sans coupure au milieu d'un tableau si possible.
+- Cadres « Astuce » : fond jaune clair, bordure jaune plus foncée à gauche, mot « Astuce : » en gras.
+- Mots-clés importants en gras ; pas de gros blocs de texte.
+- Section « Pièges fréquents » : liste numérotée (maximum 12) des confusions à éviter.
+- Check-list finale : cases à cocher (■ ou ☐), une phrase par ligne, du type « Je sais définir… / Je distingue… / J'explique… ».
+- Chaque chapitre commence sur une nouvelle page ; aucun titre orphelin en bas de page.
+
+RÈGLES
+
+- Langue : [LANGUE] uniquement.
+- Respecter les différences entre notions proches et les mettre en évidence dans des tableaux comparatifs.
+- Ne rien ajouter qui ne figure pas dans le cours fourni.
+- Si une partie du cours est illisible ou ambiguë, signale-la à la fin au lieu de deviner.
+- Livrer le résultat sous forme de fichier PDF téléchargeable.
+- À la fin, résume en 2 lignes ce que tu as produit (nombre de pages, sections incluses).
