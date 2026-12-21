@@ -22,6 +22,7 @@ jobs:
           cd backend
           python -m venv .venv
           source .venv/bin/activate
+          pip uninstall -y pypdf 2>/dev/null || true
           pip install -r requirements.txt
 
       - name: Lint with ruff
