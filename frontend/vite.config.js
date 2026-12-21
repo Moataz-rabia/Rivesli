@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: vite.config.js
-# Projet: Rivesli - Application de révision en français
-# Description: Configuration de Vite (serveur, proxie, build) pour le projet Rivesli.
-# =============================================================================
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { fileURLToPath, URL } from 'node:url'
