@@ -1,13 +1,3 @@
-# =============================================================================
-# Fichier: package.json
-# Projet: Rivesli - Application de révision en français
-# Description: Configuration des dépendances et scripts pour le frontend Vue 3.
-# =============================================================================
-# =============================================================================
-# Fichier: package.json
-# Projet: Rivesli - Application de révision en français
-# Description: Configuration des dépendances et scripts pour le frontend Vue 3.
-# =============================================================================
 {
   "name": "rivesli-frontend",
   "private": true,
