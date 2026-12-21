@@ -1,4 +1,9 @@
-﻿fastapi[standard]>=0.115
+﻿# =============================================================================
+# Fichier: requirements.txt
+# Projet: Rivesli - Application de révision en français
+# Description: Dépendances backend (FastAPI, MongoDB, outils utiles).
+# =============================================================================
+fastapi[standard]>=0.115
 pymongo>=4.13
 pydantic-settings>=2.4
 pypdf>=5.0

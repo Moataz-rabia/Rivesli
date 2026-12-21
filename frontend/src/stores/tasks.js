@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: tasks.js
+# Projet: Rivesli - Application de révision en français
+# Description: Store Pinia pour la gestion des tâches (liste, statut, filtres).
+# =============================================================================
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { api } from '@/api/client'

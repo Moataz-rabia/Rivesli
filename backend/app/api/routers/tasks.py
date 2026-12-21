@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: tasks.py
+# Projet: Rivesli - Application de révision en français
+# Description: Routes API pour la gestion des tâches de révision (CRUD + statut).
+# =============================================================================
 from typing import Literal
 
 from fastapi import APIRouter, Query, status

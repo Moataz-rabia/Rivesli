@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: pdf_storage.py
+# Projet: Rivesli - Application de révision en français
+# Description: Gestion du stockage des fichiers PDF dans le dossier uploads/.
+# =============================================================================
 import asyncio
 from pathlib import Path
 

@@ -1,4 +1,9 @@
-﻿import { api } from './client'
+﻿# =============================================================================
+# Fichier: summaries.js
+# Projet: Rivesli - Application de révision en français
+# Description: Fonctions API pour la gestion des résumés (création, statut, export).
+# =============================================================================
+import { api } from './client'
 
 export const summaries = {
   list: () => api('/summaries'),

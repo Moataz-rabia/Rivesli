@@ -1,7 +1,13 @@
+# =============================================================================
+# Fichier: ProfileView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue du profil utilisateur avec statistiques et paramètres de compte.
+# =============================================================================
 <script setup>
 import { computed, onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
+import { useTourStore } from '@/stores/tour'
 import PageHeader from '@/components/PageHeader.vue'
 import Button from '@/components/Button.vue'
 import Tag from '@/components/Tag.vue'
@@ -9,6 +15,7 @@ import ErrorState from '@/components/ErrorState.vue'
 
 const router = useRouter()
 const auth = useAuthStore()
+const tour = useTourStore()
 const localError = ref('')
 
 onMounted(() => auth.ensureGuest())
@@ -22,6 +29,11 @@ const mergeText = computed(() => {
   if (report.tasks) parts.push(`${report.tasks} tâche${report.tasks > 1 ? 's' : ''}`)
   return parts.length ? `Données de l’invité importées : ${parts.join(', ')}.` : ''
 })
+
+function replayTour() {
+  tour.requestReplay()
+  router.push('/')
+}
 
 async function logout() {
   localError.value = ''
@@ -70,6 +82,7 @@ async function removeAccount() {
       <Button to="/connexion" variant="secondary">Se connecter</Button>
     </template>
     <Button v-else variant="secondary" @click="logout">Se déconnecter</Button>
+    <Button variant="secondary" @click="replayTour">Revoir le guide</Button>
     <p v-if="localError" class="error-text" role="alert">{{ localError }}</p>
   </section>
 

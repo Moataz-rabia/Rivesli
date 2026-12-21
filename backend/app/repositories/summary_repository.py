@@ -1,4 +1,9 @@
-﻿from datetime import datetime
+﻿# =============================================================================
+# Fichier: summary_repository.py
+# Projet: Rivesli - Application de révision en français
+# Description: Repository pour la persistence des fiches résumé en MongoDB.
+# =============================================================================
+from datetime import datetime
 
 from bson import ObjectId
 from bson.errors import InvalidId

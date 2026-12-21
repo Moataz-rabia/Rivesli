@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: quizzes.py
+# Projet: Rivesli - Application de révision en français
+# Description: Routes API pour la gestion des QCM (génération, résultats).
+# =============================================================================
 from fastapi import APIRouter, BackgroundTasks, status
 
 from ...schemas.quiz import QuizOut, QuizSubmit

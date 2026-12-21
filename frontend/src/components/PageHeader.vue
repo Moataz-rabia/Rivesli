@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: PageHeader.vue
+# Projet: Rivesli - Application de révision en français
+# Description: En-tête réutilisable avec titre et éventuellement une action secondaire.
+# =============================================================================
 <script setup>
 defineProps({
   eyebrow: { type: String, default: '' },
@@ -15,7 +20,7 @@ defineProps({
       <p v-if="eyebrow" class="eyebrow">{{ eyebrow }}</p>
       <h1>{{ title }}</h1>
     </div>
-    <RouterLink v-if="profile" to="/profil" class="profile" aria-label="Mon profil">
+    <RouterLink v-if="profile" to="/profil" class="profile" aria-label="Mon profil" data-tour="profile">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <circle cx="12" cy="8" r="3.5" />
         <path d="M5 20a7 7 0 0 1 14 0" />

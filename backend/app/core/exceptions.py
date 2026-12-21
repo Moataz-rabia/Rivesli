@@ -1,4 +1,10 @@
-﻿class DomainError(Exception):
+﻿# =============================================================================
+# Fichier: exceptions.py
+# Projet: Rivesli - Application de révision en français
+# Description: Définition des exceptions personnalisées de l'application,
+#              mappées vers des réponses HTTP adaptées.
+# =============================================================================
+class DomainError(Exception):
     """Base class for business errors. Raised by services, mapped to HTTP in main.py."""
 
     code: str | None = None

@@ -1,4 +1,9 @@
-﻿import re
+﻿# =============================================================================
+# Fichier: summaries.py
+# Projet: Rivesli - Application de révision en français
+# Description: Routes API pour la gestion des résumés (création, statut, export).
+# =============================================================================
+import re
 import unicodedata
 
 from fastapi import APIRouter, BackgroundTasks, File, UploadFile, status

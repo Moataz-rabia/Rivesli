@@ -35,3 +35,12 @@ button { font: inherit; cursor: pointer; }
   border: 1px solid var(--border); border-radius: var(--radius-sm);
   background: var(--surface); color: var(--ink);
 }
+
+#splash {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center; background: var(--bg);
+}
+#splash img {
+  width: 96px; height: 96px; object-fit: contain;
+  border-radius: 22%;
+}

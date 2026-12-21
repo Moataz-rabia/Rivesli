@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: quiz.py
+# Projet: Rivesli - Application de révision en français
+# Description: Schéma Pydantic pour les questions et réponses d'un QCM.
+# =============================================================================
 from datetime import datetime
 from typing import Literal
 

@@ -1,4 +1,9 @@
-﻿from pydantic_settings import BaseSettings, SettingsConfigDict
+﻿# =============================================================================
+# Fichier: config.py
+# Projet: Rivesli - Application de révision en français
+# Description: Configuration de l'application via variables d'environnement (.env).
+# =============================================================================
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):

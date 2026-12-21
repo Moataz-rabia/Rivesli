@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: auth.py
+# Projet: Rivesli - Application de révision en français
+# Description: Routes API pour l'authentification et gestion des comptes utilisateurs.
+# =============================================================================
 from fastapi import APIRouter, Depends, status
 
 from ...schemas.auth import (

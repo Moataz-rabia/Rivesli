@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: LoginView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue de connexion / inscription des utilisateurs invités ou enregistrés.
+# =============================================================================
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'

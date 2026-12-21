@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: RegisterView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue d'inscription transformationnant l'invité en compte utilisateur.
+# =============================================================================
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'

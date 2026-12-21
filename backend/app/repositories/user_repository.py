@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: user_repository.py
+# Projet: Rivesli - Application de révision en français
+# Description: Repository pour la persistence des utilisateurs en MongoDB.
+# =============================================================================
 from datetime import datetime
 
 from bson import ObjectId

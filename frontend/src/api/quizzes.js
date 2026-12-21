@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: quizzes.js
+# Projet: Rivesli - Application de révision en français
+# Description: Fonctions API pour la gestion des QCM (génération, résultats).
+# =============================================================================
 import { api } from './client'
 
 export const quizzes = {

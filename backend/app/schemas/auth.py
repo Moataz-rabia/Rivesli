@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: auth.py
+# Projet: Rivesli - Application de révision en français
+# Description: Schéma Pydantic pour les modèles d'authentification (login, inscription).
+# =============================================================================
 from datetime import datetime
 
 from pydantic import BaseModel, Field

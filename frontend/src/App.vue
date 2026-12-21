@@ -1,6 +1,7 @@
 <script setup>
 import { useRoute } from 'vue-router'
 import BottomNav from '@/components/BottomNav.vue'
+import TourGuide from '@/components/TourGuide.vue'
 import { transitionName } from '@/router'
 
 const route = useRoute()
@@ -18,6 +19,7 @@ const route = useRoute()
       </div>
     </main>
     <BottomNav />
+    <TourGuide />
   </div>
 </template>
 

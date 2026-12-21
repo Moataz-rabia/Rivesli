@@ -1,12 +1,17 @@
+# =============================================================================
+# Fichier: BottomNav.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Barre de navigation inférieure avec les onglets Accueil, Résumés, QCM, Tâches.
+# =============================================================================
 <script setup>
 import { useRoute } from 'vue-router'
 
 const route = useRoute()
 const tabs = [
-  { to: '/', label: 'Accueil', icon: 'home' },
-  { to: '/resumes', label: 'Résumés', icon: 'resume' },
-  { to: '/qcm', label: 'QCM', icon: 'qcm' },
-  { to: '/taches', label: 'Tâches', icon: 'tasks' },
+  { to: '/', label: 'Accueil', icon: 'home', tour: 'tab-home' },
+  { to: '/resumes', label: 'Résumés', icon: 'resume', tour: 'tab-resumes' },
+  { to: '/qcm', label: 'QCM', icon: 'qcm', tour: 'tab-qcm' },
+  { to: '/taches', label: 'Tâches', icon: 'tasks', tour: 'tab-taches' },
 ]
 
 function isActive(to) {
@@ -24,6 +29,7 @@ function isActive(to) {
       class="tab"
       :class="{ active: isActive(tab.to) }"
       :aria-current="isActive(tab.to) ? 'page' : undefined"
+      :data-tour="tab.tour"
     >
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <g v-if="tab.icon === 'home'" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">

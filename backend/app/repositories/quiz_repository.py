@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: quiz_repository.py
+# Projet: Rivesli - Application de révision en français
+# Description: Repository pour la persistence des QCM en MongoDB.
+# =============================================================================
 from datetime import datetime
 
 from bson import ObjectId

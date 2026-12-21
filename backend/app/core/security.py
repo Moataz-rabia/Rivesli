@@ -1,5 +1,10 @@
 from datetime import UTC, datetime, timedelta
 
+# =============================================================================
+# Fichier: security.py
+# Projet: Rivesli - Application de révision en français
+# Description: Hachage de mots de passe et gestion des tokens d'authentification.
+# =============================================================================
 import bcrypt
 import jwt
 

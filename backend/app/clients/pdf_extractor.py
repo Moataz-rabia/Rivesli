@@ -1,4 +1,9 @@
-﻿from io import BytesIO
+﻿# =============================================================================
+# Fichier: pdf_extractor.py
+# Projet: Rivesli - Application de révision en français
+# Description: Extraction du texte extrait depuis un fichier PDF uploadé.
+# =============================================================================
+from io import BytesIO
 
 from pypdf import PdfReader
 

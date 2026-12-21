@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: task_service.py
+# Projet: Rivesli - Application de révision en français
+# Description: Service métier pour la gestion des tâches de révision (CRUD + statut).
+# =============================================================================
 from datetime import UTC, datetime
 from typing import Literal
 

@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: QuizView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue affichant les questions du QCM une par une avec choix A-B-C-D.
+# =============================================================================
 <script setup>
 import { onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'

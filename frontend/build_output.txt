@@ -1,0 +1,59 @@
+
+> rivesli-frontend@0.1.0 build
+> vite build
+
+[36mvite v8.4.4 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 86 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                    0.58 kB │ gzip:  0.34 kB
+dist/assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2    6.71 kB
+dist/assets/inter-vietnamese-wght-normal-DhWuCktV.woff2           10.30 kB
+dist/assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2            11.33 kB
+dist/assets/inter-cyrillic-wght-normal-2agz58b6.woff2             18.78 kB
+dist/assets/inter-greek-wght-normal-Cya7PFu9.woff2                18.90 kB
+dist/assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2    18.94 kB
+dist/assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2        22.28 kB
+dist/assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2         25.98 kB
+dist/assets/inter-latin-wght-normal-B-_oQOMI.woff2                48.36 kB
+dist/assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2            85.16 kB
+dist/assets/ProfileView-CkZs257v.css                               0.08 kB │ gzip:  0.09 kB
+dist/assets/LoginView-NZBQwlZs.css                                 0.15 kB │ gzip:  0.14 kB
+dist/assets/RegisterView-CZkw9FD3.css                              0.15 kB │ gzip:  0.14 kB
+dist/assets/TasksView-CV5Z6lWp.css                                 0.17 kB │ gzip:  0.14 kB
+dist/assets/QuizResultView-BS8zr2pI.css                            0.20 kB │ gzip:  0.14 kB
+dist/assets/EmptyState-DBaAoIOP.css                                0.28 kB │ gzip:  0.19 kB
+dist/assets/Tag-B6RNjblR.css                                       0.58 kB │ gzip:  0.26 kB
+dist/assets/QuizView-Dzk3r671.css                                  0.73 kB │ gzip:  0.33 kB
+dist/assets/SaveProgressBanner-n826vrMF.css                        0.74 kB │ gzip:  0.33 kB
+dist/assets/SummariesView-CUR3EGIY.css                             0.76 kB │ gzip:  0.33 kB
+dist/assets/ErrorState-0A_a2Mqv.css                                0.79 kB │ gzip:  0.39 kB
+dist/assets/QuizDetailView-ByKSS8nr.css                            0.82 kB │ gzip:  0.34 kB
+dist/assets/HomeView-oAa2Odlp.css                                  0.82 kB │ gzip:  0.40 kB
+dist/assets/SummaryDetailView-DFXDsSZd.css                         1.66 kB │ gzip:  0.55 kB
+dist/assets/index-Dv9LPaQg.css                                     9.67 kB │ gzip:  2.51 kB
+dist/assets/Tag-BVphPCKn.js                                        0.30 kB │ gzip:  0.25 kB
+dist/assets/quizzes-BsVSA7po.js                                    0.34 kB │ gzip:  0.23 kB
+dist/assets/EmptyState-blWS2mOZ.js                                 0.41 kB │ gzip:  0.31 kB
+dist/assets/client-DLrnSWTE.js                                     0.45 kB │ gzip:  0.36 kB
+dist/assets/tasks-CeEdfy3r.js                                      0.58 kB │ gzip:  0.35 kB
+dist/assets/summary-DGUGuNXg.js                                    0.88 kB │ gzip:  0.53 kB
+dist/assets/SaveProgressBanner-BGkCXpMQ.js                         0.99 kB │ gzip:  0.62 kB
+dist/assets/TasksView-B-nVKqnY.js                                  1.41 kB │ gzip:  0.88 kB
+dist/assets/NewSummaryView-cSCRU3m5.js                             1.61 kB │ gzip:  0.97 kB
+dist/assets/summaries-Bs28qhfS.js                                  1.63 kB │ gzip:  0.74 kB
+dist/assets/LoginView-6MiPCHpJ.js                                  1.85 kB │ gzip:  1.01 kB
+dist/assets/QuizView-Cy5PVY85.js                                   1.87 kB │ gzip:  1.05 kB
+dist/assets/QuizResultView-ByF0_AOe.js                             1.88 kB │ gzip:  0.96 kB
+dist/assets/ErrorState-Gb2beSH2.js                                 1.96 kB │ gzip:  0.91 kB
+dist/assets/RegisterView-B_2vSJ7i.js                               1.98 kB │ gzip:  1.06 kB
+dist/assets/SummariesView-5CF1XVl6.js                              2.02 kB │ gzip:  1.06 kB
+dist/assets/auth-BUqtkyoC.js                                       2.62 kB │ gzip:  1.13 kB
+dist/assets/ProfileView-D_Mf9gjI.js                                2.77 kB │ gzip:  1.33 kB
+dist/assets/QuizDetailView-Aq82Sl_P.js                             3.15 kB │ gzip:  1.50 kB
+dist/assets/HomeView-D0Qu49HN.js                                   3.99 kB │ gzip:  1.77 kB
+dist/assets/SummaryDetailView-CCbd0GRU.js                          8.72 kB │ gzip:  3.32 kB
+dist/assets/index-tPc0pPoZ.js                                    122.65 kB │ gzip: 47.30 kB
+
+[32m✓ built in 454ms[39m

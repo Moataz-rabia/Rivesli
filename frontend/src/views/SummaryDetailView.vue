@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: SummaryDetailView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue détaillée d'un résumé avec en bref, à retenir, astuce et temps de lecture.
+# =============================================================================
 <script setup>
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'

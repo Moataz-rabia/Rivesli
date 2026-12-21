@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: ProgressBar.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Barre de progression réutilisable pour le temps de lecture ou le statut.
+# =============================================================================
 <script setup>
 import { computed } from 'vue'
 

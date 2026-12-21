@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: NewSummaryView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue pour le téléchargement d'un PDF de cours et déclenchement de la génération.
+# =============================================================================
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'

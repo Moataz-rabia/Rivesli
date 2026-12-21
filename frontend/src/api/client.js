@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: client.js
+# Projet: Rivesli - Application de révision en français
+# Description: Wrapper fetch pour les appels API vers le backend FastAPI.
+# =============================================================================
 import { useAuthStore } from '@/stores/auth'
 import { readApiError } from './errors'
 

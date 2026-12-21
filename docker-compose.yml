@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: docker-compose.yml
+# Projet: Rivesli - Application de révision en français
+# Description: Configuration des services Docker (MongoDB) pour le développement local.
+# =============================================================================
 services:
   mongo:
     image: mongo:7

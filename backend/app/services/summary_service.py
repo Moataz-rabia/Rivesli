@@ -1,4 +1,9 @@
-﻿import asyncio
+﻿# =============================================================================
+# Fichier: summary_service.py
+# Projet: Rivesli - Application de révision en français
+# Description: Service métier pour la génération de fiches de résumé à partir de cours PDF.
+# =============================================================================
+import asyncio
 import logging
 import time
 import uuid

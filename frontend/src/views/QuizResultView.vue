@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: QuizResultView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue affichant le score final et les questions ratées avec corrections.
+# =============================================================================
 <script setup>
 import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'

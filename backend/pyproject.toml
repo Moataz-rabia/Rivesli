@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: pyproject.toml
+# Projet: Rivesli - Application de révision en français
+# Description: Configuration pytest et ruff pour le backend FastAPI.
+# =============================================================================
 [tool.pytest.ini_options]
 pythonpath = ["."]
 asyncio_mode = "auto"

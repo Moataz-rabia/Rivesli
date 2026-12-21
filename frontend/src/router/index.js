@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: router/index.js
+# Projet: Rivesli - Application de révision en français
+# Description: Configuration des routes Vue Router pour la navigation de l'app.
+# =============================================================================
 import { ref } from 'vue'
 import { createRouter, createWebHistory } from 'vue-router'
 

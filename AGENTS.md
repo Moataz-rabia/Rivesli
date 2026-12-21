@@ -148,3 +148,9 @@ api/routers -> services -> repositories -> MongoDB
   selon `meta.depth` de la route. Durées 150 à 250 ms, uniquement transform et opacity.
 - Toujours respecter prefers-reduced-motion. Pas de bibliothèque d'animation sans mon accord.
 - Les vues sont affichées dans un conteneur `.page` unique (obligatoire pour <Transition>).
+## Guide de première utilisation
+- Bulle flottante avec flèche et boutons Suivant, qui parcourt les onglets (Accueil, Résumés, QCM, Tâches)
+  puis l'icône profil. Composant maison `TourGuide.vue`, étapes dans `src/tour/steps.js`, cibles via `data-tour`.
+- Affiché une seule fois (localStorage `tour-done-v1`), seulement sur l'Accueil, après le splash.
+  Toujours un bouton "Passer". Rejouable depuis le Profil.
+- Messages courts, accessibles (role="dialog", Échap), animations réduites si demandé.

@@ -1,4 +1,9 @@
-﻿import json
+﻿# =============================================================================
+# Fichier: ai_client.py
+# Projet: Rivesli - Application de révision en français
+# Description: Client pour l'appel au modèle IA avec gestion des retry et de la sortie structurée.
+# =============================================================================
+import json
 import logging
 import time
 from asyncio import sleep

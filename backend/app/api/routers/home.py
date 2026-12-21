@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: home.py
+# Projet: Rivesli - Application de révision en français
+# Description: Routes API pour les ressources statiques et l'accueil de l'app.
+# =============================================================================
 from fastapi import APIRouter
 
 from ...schemas.home import HomeOut

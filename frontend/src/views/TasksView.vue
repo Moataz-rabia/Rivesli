@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: TasksView.vue
+# Projet: Rivesli - Application de révision en français
+# Description: Vue de la liste des tâches avec onglets À faire / Faites / Toutes.
+# =============================================================================
 <script setup>
 import { onMounted, ref } from 'vue'
 import { useTasksStore } from '@/stores/tasks'

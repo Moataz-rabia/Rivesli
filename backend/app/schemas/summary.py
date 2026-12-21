@@ -1,4 +1,9 @@
-﻿from datetime import datetime
+﻿# =============================================================================
+# Fichier: summary.py
+# Projet: Rivesli - Application de révision en français
+# Description: Schéma Pydantic représentant la fiche de résumé générée à partir d'un PDF.
+# =============================================================================
+from datetime import datetime
 from typing import Literal
 
 from pydantic import BaseModel, Field

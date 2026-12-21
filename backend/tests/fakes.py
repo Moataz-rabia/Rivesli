@@ -1,4 +1,9 @@
-﻿from datetime import UTC, datetime
+﻿# =============================================================================
+# Fichier: fakes.py
+# Projet: Rivesli - Application de révision en français
+# Description: Mocks et fakes pour les tests unitaires (pas d'appel réseau, pas de MongoDB réel).
+# =============================================================================
+from datetime import UTC, datetime
 from itertools import count
 
 from pymongo.errors import DuplicateKeyError

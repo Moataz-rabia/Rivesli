@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: quiz_service.py
+# Projet: Rivesli - Application de révision en français
+# Description: Service métier pour la génération de QCM à partir des fiches de résumé.
+# =============================================================================
 import logging
 import time
 from datetime import UTC, datetime

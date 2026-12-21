@@ -1,4 +1,10 @@
-﻿import logging
+﻿# =============================================================================
+# Fichier: main.py
+# Projet: Rivesli - Application de révision en français
+# Description: Point d'entrée de l'application FastAPI avec configuration des routes,
+#              dépendances et démarrage du serveur.
+# =============================================================================
+import logging
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request

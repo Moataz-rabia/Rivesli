@@ -1,5 +1,10 @@
 ﻿from typing import Annotated
 
+# =============================================================================
+# Fichier: deps.py
+# Projet: Rivesli - Application de révision en français
+# Description: Dépendances injectées par FastAPI (sessions DB, services, utilisateurs).
+# =============================================================================
 from fastapi import Depends, Request
 from fastapi.security import HTTPBearer
 from pymongo.asynchronous.database import AsyncDatabase

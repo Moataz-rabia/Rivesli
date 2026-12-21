@@ -1,3 +1,8 @@
+# =============================================================================
+# Fichier: task.py
+# Projet: Rivesli - Application de révision en français
+# Description: Schéma Pydantic pour la création et la mise à jour d'une tâche de révision.
+# =============================================================================
 from datetime import datetime
 from typing import Literal
 
