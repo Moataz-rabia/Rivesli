@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: TourGuide.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Guide de tournée guidant l'utilisateur dans la découverte de l'app.
-# =============================================================================
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'

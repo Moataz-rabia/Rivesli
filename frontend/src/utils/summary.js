@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: summary.js
-# Projet: Rivesli - Application de révision en français
-# Description: Utilitaires de formatage pour les fiches résumé (statuts, messages d'erreur).
-# =============================================================================
 export const STATUS_LABELS = {
   en_cours: 'En cours',
   pret: 'Prêt',

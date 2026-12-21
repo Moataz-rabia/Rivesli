@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: main.js
-# Projet: Rivesli - Application de révision en français
-# Description: Point d'entrée de l'application Vue 3 - création et montage de l'instance.
-# =============================================================================
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import '@fontsource-variable/inter'

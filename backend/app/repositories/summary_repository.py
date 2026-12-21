@@ -103,7 +103,7 @@ class SummaryRepository:
         )
         return result.modified_count
 
-    async def delete_all_for_owner(self, owner_id: str) -> list[dict]:
+    async def delete_all_for_owner(self, owner_id: str) -> list:
         docs = [doc async for doc in self._col.find({"owner_id": owner_id})]
         await self._col.delete_many({"owner_id": owner_id})
         return [_out(doc) for doc in docs]

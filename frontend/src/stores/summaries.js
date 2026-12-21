@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: summaries.js
-# Projet: Rivesli - Application de révision en français
-# Description: Store Pinia pour la gestion des résumés (état, statut, méthodes).
-# =============================================================================
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { summaries } from '@/api/summaries'

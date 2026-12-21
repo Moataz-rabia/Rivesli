@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: PageHeader.vue
-# Projet: Rivesli - Application de révision en français
-# Description: En-tête réutilisable avec titre et éventuellement une action secondaire.
-# =============================================================================
 <script setup>
 defineProps({
   eyebrow: { type: String, default: '' },

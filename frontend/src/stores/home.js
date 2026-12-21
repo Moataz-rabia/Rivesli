@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: home.js
-# Projet: Rivesli - Application de révision en français
-# Description: Store Pinia pour les données d'accueil (objectif hebdomadaire).
-# =============================================================================
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { home } from '@/api/home'

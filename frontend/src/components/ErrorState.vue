@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: ErrorState.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Composant affichant une état d'erreur avec message et bouton de réessai.
-# =============================================================================
 <script setup>
 defineProps({
   message: { type: String, default: '' },

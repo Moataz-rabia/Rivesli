@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: BottomNav.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Barre de navigation inférieure avec les onglets Accueil, Résumés, QCM, Tâches.
-# =============================================================================
 <script setup>
 import { useRoute } from 'vue-router'
 

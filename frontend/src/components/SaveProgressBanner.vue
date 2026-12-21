@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: SaveProgressBanner.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Banner en haut de page affichant l'état de sauvegarde automatique.
-# =============================================================================
 <script setup>
 import { useAuthStore } from '@/stores/auth'
 import Button from './Button.vue'

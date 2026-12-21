@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: QuizDetailView.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Vue affichant une question individuelle du QCM avec les réponses possibles.
-# =============================================================================
 <script setup>
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'

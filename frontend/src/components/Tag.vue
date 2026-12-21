@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: Tag.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Composant affichage d'un tag étiquette (succès, info, warning, danger).
-# =============================================================================
 <script setup>
 defineProps({
   label: { type: String, required: true },

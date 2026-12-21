@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: SummaryCard.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Carte réutilisable affichant les informations d'un résumé (titre, date, statut).
-# =============================================================================
 <script setup>
 import Tag from './Tag.vue'
 import { formatDate, statusLabel, statusTone } from '@/utils/summary'

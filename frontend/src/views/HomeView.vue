@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: HomeView.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Vue principale de l'accueil affichant l'objectif hebdomadaire et les actions rapides.
-# =============================================================================
 <script setup>
 import { computed, onMounted } from 'vue'
 import { useHomeStore } from '@/stores/home'

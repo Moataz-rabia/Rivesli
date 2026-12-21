@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: auth.js
-# Projet: Rivesli - Application de révision en français
-# Description: Store Pinia pour la gestion de l'authentification et du statut utilisateur.
-# =============================================================================
 import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import { authApi } from '@/api/auth'

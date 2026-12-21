@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: errors.js
-# Projet: Rivesli - Application de révision en français
-# Description: Classe d'erreur personnalisée pour les réponses du backend API.
-# =============================================================================
 export class ApiError extends Error {
   constructor(message, { status = 0, code = '', detail = null } = {}) {
     super(message)

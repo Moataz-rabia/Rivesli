@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: EmptyState.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Composant affichant un état vide avec illustration et message encourageant.
-# =============================================================================
 <script setup>
 defineProps({
   title: { type: String, required: true },

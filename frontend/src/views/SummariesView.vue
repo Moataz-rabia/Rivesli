@@ -1,9 +1,4 @@
-﻿# =============================================================================
-# Fichier: SummariesView.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Vue listant tous les résumés générés avec leurs statuts et métadonnées.
-# =============================================================================
-<script setup>
+﻿<script setup>
 import { onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useSummariesStore } from '@/stores/summaries'

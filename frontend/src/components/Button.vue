@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: Button.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Bouton réutilisable décliné en plusieurs styles (primary, secondary, success).
-# =============================================================================
 <script setup>
 defineProps({
   variant: { type: String, default: 'primary' },

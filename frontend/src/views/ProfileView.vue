@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: ProfileView.vue
-# Projet: Rivesli - Application de révision en français
-# Description: Vue du profil utilisateur avec statistiques et paramètres de compte.
-# =============================================================================
 <script setup>
 import { computed, onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'

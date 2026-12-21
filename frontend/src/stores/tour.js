@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: tour.js
-# Projet: Rivesli - Application de révision en français
-# Description: Store Pinia pour l'état du guide de tournée (étapes complétées).
-# =============================================================================
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { steps } from '@/tour/steps'
