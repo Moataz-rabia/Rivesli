@@ -66,7 +66,7 @@ class UserRepository:
         oid = _oid(user_id)
         return bool(oid and (await self._col.delete_one({"_id": oid})).deleted_count)
 
-    async def list_inactive_guests(self, cutoff: datetime) -> list[dict]:
+    async def list_inactive_guests(self, cutoff: datetime) -> list:
         query = {
             "is_guest": True,
             "$or": [

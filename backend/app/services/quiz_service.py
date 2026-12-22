@@ -51,7 +51,7 @@ class QuizService:
             raise RuntimeError("owner_id est requis pour cette opération.")
         return self._owner_id
 
-    async def list_quizzes(self, summary_id: str | None = None) -> list[dict]:
+    async def list_quizzes(self, summary_id: str | None = None) -> list:
         return await self._repo.list(self._require_owner(), summary_id=summary_id)
 
     async def get_quiz(self, quiz_id: str) -> dict:

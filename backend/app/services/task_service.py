@@ -18,7 +18,7 @@ class TaskService:
         self._repo = repo
         self._owner_id = owner_id
 
-    async def list_tasks(self, state: Literal["todo", "done", "all"] = "all") -> list[dict]:
+    async def list_tasks(self, state: Literal["todo", "done", "all"] = "all") -> list:
         done = None if state == "all" else state == "done"
         return await self._repo.list(self._owner_id, done)
 

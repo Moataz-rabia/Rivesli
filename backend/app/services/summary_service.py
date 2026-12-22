@@ -54,7 +54,7 @@ class SummaryService:
             raise RuntimeError("owner_id est requis pour cette opération.")
         return self._owner_id
 
-    async def list_summaries(self) -> list[dict]:
+    async def list_summaries(self) -> list:
         return await self._repo.list(self._require_owner())
 
     async def get_summary(self, summary_id: str) -> dict:

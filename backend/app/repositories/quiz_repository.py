@@ -35,7 +35,7 @@ class QuizRepository:
         await self._col.create_index([("owner_id", 1), ("created_at", -1)])
         await self._col.create_index([("owner_id", 1), ("summary_id", 1)])
 
-    async def list(self, owner_id: str, summary_id: str | None = None) -> list[dict]:
+    async def list(self, owner_id: str, summary_id: str | None = None) -> list:
         query: dict = {"owner_id": owner_id}
         if summary_id is not None:
             query["summary_id"] = summary_id

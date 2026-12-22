@@ -35,7 +35,7 @@ class SummaryRepository:
         await self._col.create_index([("owner_id", 1), ("created_at", -1)])
         await self._col.create_index([("owner_id", 1), ("status", 1), ("created_at", 1)])
 
-    async def list(self, owner_id: str) -> list[dict]:
+    async def list(self, owner_id: str) -> list:
         cursor = self._col.find({"owner_id": owner_id}).sort("created_at", -1)
         return [_out(doc) async for doc in cursor]
 

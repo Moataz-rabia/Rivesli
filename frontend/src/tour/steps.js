@@ -1,8 +1,3 @@
-# =============================================================================
-# Fichier: steps.js
-# Projet: Rivesli - Application de révision en français
-# Description: Étapes du guide de tournée (TourGuide) ciblant les différents écrans.
-# =============================================================================
 export const steps = [
   {
     target: 'tab-home',

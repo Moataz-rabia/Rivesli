@@ -36,7 +36,7 @@ class TaskRepository:
         await self._col.create_index("owner_id")
         await self._col.create_index([("owner_id", 1), ("due_at", 1)])
 
-    async def list(self, owner_id: str, done: bool | None = None) -> list[dict]:
+    async def list(self, owner_id: str, done: bool | None = None) -> list:
         query: dict = {"owner_id": owner_id}
         if done is not None:
             query["done"] = done
@@ -44,7 +44,7 @@ class TaskRepository:
 
     async def list_due_between(
         self, owner_id: str, start: datetime, end: datetime, done: bool = False
-    ) -> list[dict]:
+    ) -> list:
         query = {
             "owner_id": owner_id,
             "done": done,
