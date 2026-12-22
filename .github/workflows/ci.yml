@@ -23,20 +23,18 @@ jobs:
           python -m venv .venv
           source .venv/bin/activate
           pip uninstall -y pypdf 2>/dev/null || true
-          pip install -r requirements.txt
+          pip install -r requirements.txt -r requirements-dev.txt
 
       - name: Lint with ruff
         run: |
           cd backend
           source .venv/bin/activate
-          pip install ruff 2>/dev/null || true
           ruff check .
 
       - name: Run tests
         run: |
           cd backend
           source .venv/bin/activate
-          pip install pytest 2>/dev/null || true
           pytest
 
   frontend-test:
